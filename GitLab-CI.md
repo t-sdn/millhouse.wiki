@@ -55,3 +55,14 @@ Edit /srv/gitlab-runner/config.toml like this:
 ```
 
 ref: http://doc.gitlab.com/ci/docker/using_docker_images.html#how-to-enable-overwriting
+
+
+Spawn multi runner
+------------------
+
+Edit /srv/gitlab-runner/config.toml like this:
+
+```
+[[runners]]
+limit = 1 # Change this!
+```
