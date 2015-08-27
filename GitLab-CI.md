@@ -63,6 +63,5 @@ Spawn multi runner
 Edit /srv/gitlab-runner/config.toml like this:
 
 ```
-[[runners]]
-limit = 1 # Change this!
+concurrent = 1 # Change this!
 ```
